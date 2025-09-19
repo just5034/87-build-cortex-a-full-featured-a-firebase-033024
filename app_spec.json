@@ -1,0 +1,1 @@
+{"name": "87-build-cortex-a-full-featured-a-firebase-033024", "spec": {"port": 8000, "containers": [{"image": "", "name": "87-build-cortex-a-full-featured-a-firebase-033024", "port": 8000, "registry_secret": "benchmarks-docker-credentials"}]}}
